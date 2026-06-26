@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
